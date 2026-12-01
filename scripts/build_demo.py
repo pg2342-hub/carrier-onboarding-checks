@@ -183,7 +183,7 @@ def build():
 .st-pass{{color:var(--green)}}.st-review{{border:1.5px dashed var(--ink)}}.st-reject{{background:var(--ink);color:var(--paper);border-color:var(--ink)}}
 .v.bad{{max-width:none}}
 .v.bad:not(.crit)::before{{content:"";display:inline-block;width:9px;height:9px;border:1.5px solid var(--ink);border-radius:2px;margin-right:6px;vertical-align:1px}}
-.tl{{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:18px 22px 8px}}
+.tl{{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 22px 8px}}
 .tl-axis{{position:relative;height:18px;margin-left:0;font:400 11px/1 var(--mono);color:var(--ink-2)}}
 .tl-axis span{{position:absolute;top:0;transform:translateX(-2px)}}
 .tl-row{{padding:14px 0;border-top:1px solid var(--rule-soft)}}
